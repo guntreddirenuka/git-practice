@@ -1,1 +1,1 @@
-child branch text commit 2
+child branch text commit 3
